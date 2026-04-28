@@ -1,0 +1,125 @@
+/* 🔹 Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🔹 Layout */
+body {
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+/* 🔹 Navbar (clean + modern) */
+nav {
+  background: #ffffff;
+  padding: 14px 25px;
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+nav a {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #2563eb;
+}
+
+/* 🔹 Container */
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* 🔹 Title */
+.container h1 {
+  margin-bottom: 15px;
+}
+
+/* 🔹 Add Button */
+.add-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  background: #2563eb;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.add-btn:hover {
+  background: #1e40af;
+}
+
+/* 🔹 Card (modern light look) */
+.user-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+
+  border: 1px solid #eee;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+
+  transition: 0.2s;
+}
+
+/* 🔥 subtle hover */
+.user-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* 🔹 Text */
+.user-card h3 {
+  margin-bottom: 4px;
+  font-size: 16px;
+}
+
+.user-card p {
+  color: #777;
+  font-size: 13px;
+}
+
+/* 🔹 Button area */
+.actions {
+  margin-top: 10px;
+}
+
+/* 🔹 Buttons */
+button, a.button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+/* ✏ Edit */
+.edit-btn {
+  background: #facc15;
+}
+
+.edit-btn:hover {
+  background: #fde047;
+}
+
+/* 🗑 Delete */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #f87171;
+}
